@@ -1,6 +1,6 @@
 ### Hello There 👋
 
-My name is Justin Pauley and I'm a Staff Data Developer based in Canada. I primarily work on Analytics Engineering for Shopify.
+My name is Justin Pauley and I'm a Staff Software Engineer based in Canada working for Shopify.
 
 - 📫 How to reach me: [www.justinpauley.com](https://www.justinpauley.com/pages/contact)
 - 🔭 Currently learning: Rust
